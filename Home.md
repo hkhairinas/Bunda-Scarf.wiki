@@ -8,5 +8,5 @@
 
 === Terima Kasih ===
 
-=== Silahkan Hubungi : tommygaool@gmail.com ===
+=== Silahkan Hubungi : tomgithawk@gmail.com ===
 === Jika ada pertanyaan lebih lanjut ===
