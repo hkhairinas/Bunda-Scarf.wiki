@@ -8,6 +8,6 @@
 
 === Terima Kasih ===
 
-=== Silahkan Hubungi : tomgithawk@gmail.com ===
+Contact Me  : https://tommyhawk95.github.io/
 
 === Jika ada pertanyaan lebih lanjut ===
